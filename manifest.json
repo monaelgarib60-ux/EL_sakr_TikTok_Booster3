@@ -1,0 +1,22 @@
+
+{
+  "name": "EL_sakr TikTok Booster",
+  "short_name": "EL_sakr",
+  "description": "أداة تحليل وتحسين محتوى TikTok",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0713",
+  "theme_color": "#7c3aed",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
