@@ -2,38 +2,73 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09090f">
-<title>EL_sakr TikTok Booster</title>
-<link rel="stylesheet" href="style.css">
-<link rel="manifest" href="manifest.json">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <title>EL_sakr TikTok Booster</title>
 </head>
 <body>
 
-<header>
-  <h1>🦅 EL_sakr</h1>
-  <p>TikTok Smart Growth Assistant</p>
-</header>
+  <header>
+    <h1>🦅 EL_sakr</h1>
+    <p>لوحة تحليل وتطوير حساب TikTok</p>
+  </header>
 
-<main>
-  <section class="card">
-    <h2>🔗 تحليل رابط TikTok</h2>
-    <input id="videoUrl" placeholder="ضع رابط الفيديو هنا">
-    <button onclick="analyze()">تحليل الرابط</button>
-    <div id="result"></div>
-  </section>
+  <main>
+    <section class="card">
+      <h2>تحليل فيديو TikTok</h2>
+      <input
+        type="url"
+        id="videoUrl"
+        placeholder="ضع رابط فيديو TikTok هنا"
+      >
+      <button onclick="analyze()">تحليل الرابط</button>
+      <div id="result"></div>
+    </section>
 
-  <section class="card">
-    <h2>🚀 أدوات النمو</h2>
-    <p>📈 تحسين الوصول الحقيقي</p>
-    <p>👥 جذب متابعين مهتمين</p>
-    <p>🎯 اقتراحات تطوير المحتوى</p>
-  </section>
-</main>
+    <section class="card">
+      <h2>🎯 أهداف المتابعين</h2>
+      <p>اختر هدفك لمتابعة تقدم حسابك.</p>
 
-<footer>EL_sakr © 2026</footer>
+      <select id="goal">
+        <option value="1000">1,000 متابع</option>
+        <option value="5000">5,000 متابع</option>
+        <option value="10000">10,000 متابع</option>
+        <option value="50000">50,000 متابع</option>
+        <option value="100000">100,000 متابع</option>
+      </select>
 
-<script src="script.js"></script>
+      <label for="currentFollowers">عدد متابعيك الحالي:</label>
+      <input
+        type="number"
+        id="currentFollowers"
+        min="0"
+        placeholder="اكتب عدد المتابعين"
+      >
+
+      <button onclick="updateGoal()">احسب التقدم</button>
+
+      <div id="goalResult"></div>
+      <progress id="progressBar" value="0" max="100"></progress>
+    </section>
+
+    <section class="card">
+      <h2>💡 نصائح النمو</h2>
+      <ul>
+        <li>انشر محتوى أصليًا بانتظام.</li>
+        <li>اهتم بجودة الفيديو والصوت.</li>
+        <li>استخدم وصفًا واضحًا وهاشتاجات مناسبة.</li>
+        <li>راجع إحصائيات المشاهدات والتفاعل.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    EL_sakr © 2026
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
